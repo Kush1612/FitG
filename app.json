@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "FitG",
+    "slug": "fitgoals-app",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/773230fe-7830-4bb5-9ce9-175ad686956b",
+      "fallbackToCacheTimeout": 0
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "fitgoals",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f6f4ef"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f6f4ef"
+      },
+      "package": "com.kshitij_1612.fitgoalsapp"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#111111"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow FitG to access your photos for profile avatars."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "773230fe-7830-4bb5-9ce9-175ad686956b"
+      }
+    }
+  }
+}
